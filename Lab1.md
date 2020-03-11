@@ -43,7 +43,146 @@ Learn and apply the concepts of Python and Machine learning to solve the given p
 
 ### Output:
 
- ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/2_OP.PNG?raw=true)
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/2_op.PNG?raw=true)
+
+
+### 3Q. 
+1.	Flight Ticket Booking System
+2.	Created Flight, employee, Passenger, Baggage, Fare, Ticket classes
+3.	Passenger class will take the input from the user.
+4.	Baggage class is the parent class for Fare Class.
+5.	Using Multiple Inheritance concept ticket class will inherit the properties of Passenger Class and Fare class will calculate the final cost of the passenger’s ticket.
 
 
 
+### Code:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/3.1.PNG?raw=true)
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/3.2.PNG?raw=true)
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/3.3.PNG?raw=true)
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/3.4.PNG?raw=true)
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/3.5.PNG?raw=true)
+
+### Output:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/3.out.PNG?raw=true)
+
+
+###  4Q. 
+1.	Imported Beautifulsoup module.
+2.	Getting the webpage using request.get method and storing response in a variable.
+3.	Parsed the HTML content and then fetched the title.
+4.	After that checked for all course titles and overviews.
+5.	Iterating and printing 
+
+
+### Code:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/4_code.PNG?raw=true)
+
+### Output:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/4_op.PNG?raw=true)
+
+### 5Q. 
+1.	Imported the relevant modules.
+2.	Used CC.csv file. Read the file using read.csv function.
+3.	Used label encoder for transforming non-numeric data to numeric.
+4.	Transforming non-numeric value to a numeric type.
+5.	Filling the null values with mean values.
+6.	Splitting the train and test data.
+7.	Found the accuracy using KNN, SVM, Naïve Bayes
+
+
+### Code:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/5.1.PNG?raw=true)
+
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/5.2.PNG?raw=true)
+
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/5.3.PNG?raw=true)
+
+
+### Output:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/5.output.PNG?raw=true)
+
+
+### 6Q. 
+1.	Imported the relevant modules.
+2.	Reading the file CC.csv. Replaced null values with mean values.
+3.	Applied K-Means and plotted the Elbow graph.
+4.	We can observe from the graph that is k=3.
+6.	Found silhouette score for different k values.
+
+
+### Code:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/6.1.PNG?raw=true)
+
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/6.2.PNG?raw=true)
+
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/6.3.PNG?raw=true)
+
+
+### Output:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/6.output.PNG?raw=true)
+
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/6.out.PNG?raw=true)
+
+
+###  7Q. 
+1.	Reading the input file and applied tokenization using nltk.word_tokenize.
+2.	Performed lemmatization using wordnet Lemmetizer.
+3.	Split into trigrams and getting the trigrams with frequency.
+4.	Finding the top ten trigrams using most_common method.
+
+### Code:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/7.1.PNG?raw=true)
+
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/7.2.PNG?raw=true)
+
+
+### Output:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/7.01.PNG?raw=true)
+
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/7.02.PNG?raw=true)
+
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/7.03.PNG?raw=true)
+
+
+###  8Q. 
+1.	Before applying EDA printed mean square error and r2 score.
+2.	Removed null values. Filled it with mean values.
+3.	Checked mean square error and r2 score again.
+
+### Code:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/8.1.PNG?raw=true)
+
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/8.2.PNG?raw=true)
+
+
+### Output:
+
+ ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab1/Images/8.output.PNG?raw=true)
+
+
+## Conclusion:
+Learned Python data structures like list, dictionaries, understood how python supports Object Oriented Concepts, Learned Machine Learning algorithms like SVM, KNN, Naïve Bayes and plotting graphs. After completing the lab we got a good understanding on Python and ML
