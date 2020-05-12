@@ -53,5 +53,40 @@ Batch size from 40 to 50, there is no much change in the loss.
 Optimizer from adam to rmsprop, the loss is less.
 Activation function from sigmoid to softmax, then the loss has increased.
 Below are the plotted losses.
+
 ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/9.png)
 ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/10.png)
+
+
+## Problem 2:
+### Problem Statement
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/11.png)
+
+**Step 1:**
+Importing all the packages that are required for the logistic regression.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/12.png)
+
+**Step 2:**
+Read the data from heart.csv using read csv method.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/13.png)
+
+**Step 3:**
+Here we are using sequential model by adding few dense layers with activation function as relu, and sigmoid in the output layer. Now we compile the built model using the binary crossentropy as the loss function and adam as the optimizer.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/14.png)
+
+**Step 4:**
+After compiling, we fit the model using epochs as 50 and batch size as 30. After running it, we got an accuracy of 85%.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/15.png)
+
+**Step 5:**
+We evaluate the model and the obtained score is loss of 43% and accuracy of 77%.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/16.png)
+
+**Step 6:**
+Below are the commands to plot the graphs using the tensor board.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/17.png)
+
+**Step 7:**
+Below are the graphs for the accuracy, loss, val_accuracy and val_loss after and before changing the hyper parameters.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/18.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/19.png)
