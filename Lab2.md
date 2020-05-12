@@ -192,40 +192,40 @@ After fitting the model, we must test it by predicting the sentiment. Now we tak
 
 ## Problem 6:
 ### Problem Statement:
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/49.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/6.1.png)
 
 **Step 1:**
 Have used the same code of problem 4, but have changed a few hyper parameters to tune the data. We have used CNN model here, changed the loss function to binary crossentropy, modified the classifier to adam with learning rate, decreased the embed dimension. Have also reduced the batch size. Using all this we have built the model. The accuracy has increased from 66% to 86.05%.
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/50.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/49.png)
 
 **Step 2:**
 Have used the same code of problem 5 but have changed a few hyper parameters to tune the data. We have used LSTM model here, changed the loss function to binary crossentropy, modified the classifier to adam with learning rate, decreased the embed dimension and lstm_out. Have also reduced the batch size. Using all this we have built the model. The accuracy has increased from 65% to 86.21%.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/50.png)
 ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/51.png)
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/52.png)
 
 ## Problem 7:
 ### Problem Statement:
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/53.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/7.1.png)
 
 Step1: 
 From Keras Library Import the Input, Dense, Model packages
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/54.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/52.png)
 
 Step 2:
 Encode the input image and decoded is the lossy reconstruction of the input image. Create a separate encoder and decoder model. Compiling the model.
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/55.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/53.png)
 
 Step 3:
 Import mnist and load data to test and train data respectively to x_train and x_test. We have scaled the training and testing data. After scaling we are reshaping the data and fitting the data using autoencoder. Here we have used batch size as 256 and epochs as 20.
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/56.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/54.png)
 
 Step 4:
 Using the encoder and decoder models to get the encoded images and decoded images
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/57.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/55.png)
 
 Step 5:
 Display the original image which is in the dataset using imshow and decoded image using decoded_imgs[ ]
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/58.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/56.png)
 
 ## Evaluation & Discussion:
 Have performed all the objectives as mentioned and have met all the necessary criteria. All the programs were successfully executed.
