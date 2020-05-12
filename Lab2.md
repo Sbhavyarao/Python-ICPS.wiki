@@ -32,6 +32,7 @@ Loading the boston data set.
 Defining the required optimizer, and creating the sequential model. We have chosen relu and softmax as activation functions. We have complied the model using rmsprop as optimizer and mae as loss function.
 ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/3.png)
 
+
 **Step 4:**
 Initialising the tensor board and fitting the model using the tensor board as call backs.
 ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/4.png)
@@ -200,8 +201,8 @@ Have used the same code of problem 4, but have changed a few hyper parameters to
 
 **Step 2:**
 Have used the same code of problem 5 but have changed a few hyper parameters to tune the data. We have used LSTM model here, changed the loss function to binary crossentropy, modified the classifier to adam with learning rate, decreased the embed dimension and lstm_out. Have also reduced the batch size. Using all this we have built the model. The accuracy has increased from 65% to 86.21%.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/6.2.1.png)
 ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/50.png)
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/51.png)
 
 ## Problem 7:
 ### Problem Statement:
@@ -209,14 +210,15 @@ Have used the same code of problem 5 but have changed a few hyper parameters to 
 
 Step1: 
 From Keras Library Import the Input, Dense, Model packages
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/52.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/51.png)
 
 Step 2:
 Encode the input image and decoded is the lossy reconstruction of the input image. Create a separate encoder and decoder model. Compiling the model.
-![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/53.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/52.png)
 
 Step 3:
 Import mnist and load data to test and train data respectively to x_train and x_test. We have scaled the training and testing data. After scaling we are reshaping the data and fitting the data using autoencoder. Here we have used batch size as 256 and epochs as 20.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/53.png)
 ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/54.png)
 
 Step 4:
