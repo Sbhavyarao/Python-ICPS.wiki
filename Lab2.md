@@ -136,6 +136,7 @@ Plotted the training and testing accuracy and loss. At last have also printed th
 
 ## Problem 4:
 ### Problem Statement:
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/4.1.png)
 
 **Step1 :**
 First we have to import all the packages that are necessary for the LSTM model.
@@ -160,3 +161,76 @@ Now we fit the model with all the above parameters, taking epochs as 5 and batch
 **Step 6:**
 After fitting the model, we have to test it by predicting the sentiment. Now we take a phrase, predict the class of it, then compare it with the results provided in the sampleSubmission.csv. the actual and the predicted value is matched, which means our model is a good fit.
 ![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/41.png)
+
+## Problem 5: 
+### Problem Statement
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/42.png)
+
+**Step1 :**
+First we have to import all the packages that are necessary for the LSTM model.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/43.png)
+
+**Step 2:**
+We use pandas read csv function to read the csv files into training and test data frames. Next we drop few unnecessary columns along with the target column. Now we apply lambda function which will get applied for all the rows of the mentioned column. Here this function changes all the phrases that come from movie dataset into the lower case.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/44.png)
+
+**Step 3:**
+We consider the phrase column along which contains the reviews, we now tokenize the sentences into words. Then we transform these tokens into sequences and add some padding to make every word to a constant or fixed size. And we print the shape.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/45.png)
+
+**Step 4:**
+Here in this step we add layers such as embedding, LSTM and output layers. While compiling we have used categorical crossentropy as loss function and adam as optimizer. We have used label encoder to transform the non-numeric data to numeric data and perform one hot encoding. Then we will split the data into training data and testing data. 
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/46.png)
+
+**Step 5:**
+Now we fit the model with all the above parameters, taking epochs as 5 and batch size as 40. After running the epochs, accuracy is obtained as 65%.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/47.png)
+
+**Step 6:**
+After fitting the model, we must test it by predicting the sentiment. Now we take a phrase, predict the class of it, then compare it with the results provided in the sampleSubmission.csv. the actual and the predicted value is matched, which means our model is a good fit.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/48.png)
+
+## Problem 6:
+### Problem Statement:
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/49.png)
+
+**Step 1:**
+Have used the same code of problem 4, but have changed a few hyper parameters to tune the data. We have used CNN model here, changed the loss function to binary crossentropy, modified the classifier to adam with learning rate, decreased the embed dimension. Have also reduced the batch size. Using all this we have built the model. The accuracy has increased from 66% to 86.05%.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/50.png)
+
+**Step 2:**
+Have used the same code of problem 5 but have changed a few hyper parameters to tune the data. We have used LSTM model here, changed the loss function to binary crossentropy, modified the classifier to adam with learning rate, decreased the embed dimension and lstm_out. Have also reduced the batch size. Using all this we have built the model. The accuracy has increased from 65% to 86.21%.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/51.png)
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/52.png)
+
+## Problem 7:
+### Problem Statement:
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/53.png)
+
+Step1: 
+From Keras Library Import the Input, Dense, Model packages
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/54.png)
+
+Step 2:
+Encode the input image and decoded is the lossy reconstruction of the input image. Create a separate encoder and decoder model. Compiling the model.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/55.png)
+
+Step 3:
+Import mnist and load data to test and train data respectively to x_train and x_test. We have scaled the training and testing data. After scaling we are reshaping the data and fitting the data using autoencoder. Here we have used batch size as 256 and epochs as 20.
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/56.png)
+
+Step 4:
+Using the encoder and decoder models to get the encoded images and decoded images
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/57.png)
+
+Step 5:
+Display the original image which is in the dataset using imshow and decoded image using decoded_imgs[ ]
+![](https://github.com/Sbhavyarao/Python-ICPS/blob/master/Lab%20Assignments/Lab2/Screenshots_Lab_2/58.png)
+
+## Evaluation & Discussion:
+Have performed all the objectives as mentioned and have met all the necessary criteria. All the programs were successfully executed.
+
+
+## Conclusion:
+We learned how to apply deep learning concepts and algorithms to analyze different machine learning problems. We have also learned how to do the predictions on different datasets using appropriate algorithms.
+
